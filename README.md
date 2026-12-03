@@ -26,3 +26,14 @@ CITYGUARD MOBILE ACCOUNT
 email: sashivana2@gmail.com
 username: mycamac
 password: Myca12345678
+
+https://www.istockphoto.com/video/young-victim-man-fainted-after-motorcycle-accident-and-ambulance-arriving-on-city-gm2207182758-624427138
+https://www.istockphoto.com/video/mature-woman-lying-down-bleeding-on-street-after-a-accident-gm2258029862-671059841
+https://www.istockphoto.com/video/asian-adult-granddaughter-hurrying-over-to-her-fallen-grandpa-in-coma-on-floor-and-gm1392074994-448444462
+https://www.istockphoto.com/video/a-man-with-telephone-helping-a-young-woman-lying-on-the-road-after-a-car-accident-gm2155177380-576004262
+https://www.istockphoto.com/video/young-road-cyclist-rubbing-injured-knee-while-having-an-accident-gm1353962259-428910204
+https://www.istockphoto.com/video/ld-silver-sedan-crashing-into-a-black-minivan-at-the-crossroad-gm948764164-258991264
+https://www.istockphoto.com/video/drone-shot-parking-lot-with-flooded-cars-after-heavy-rainstorm-in-bedford-canada-gm1726012345-541281550
+https://www.istockphoto.com/video/old-building-on-fire-gm472902830-64507993
+https://www.istockphoto.com/video/front-porch-security-camera-home-front-porch-burglary-gm1084309694-290934072
+https://www.istockphoto.com/video/terrorists-torture-the-soldier-gm811187846-131996415
